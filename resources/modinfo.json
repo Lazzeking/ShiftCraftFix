@@ -1,0 +1,14 @@
+{
+    "type": "code",
+    "modid": "shiftcraftfix",
+    "name": "Shift Craft Fix",
+    "authors": [
+        "Lazzeking"
+    ],
+    "version": "0.1.0",
+    "side": "Universal",
+    "dependencies": {
+        "game": "1.22.0"
+    },
+    "description": "Fixes two vanilla shift-click crafting bugs"
+}
