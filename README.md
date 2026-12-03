@@ -5,7 +5,7 @@ Fixes two vanilla bugs in shift-click crafting (see anegostudios/VintageStory-Is
 - When only part of a craft fits in the inventory, the rest dropped on the ground without using up its ingredients, a free craft.
 - When the leftovers in the grid make a different recipe, that recipe was crafted and dropped on the ground.
 
-Stashed out of Polymorph, not released yet.
+Stashed out of Polymorph as it was out of scope (yup, rabbit holes go this far)
 
 ## Config
 
